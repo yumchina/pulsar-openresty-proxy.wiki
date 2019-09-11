@@ -1,4 +1,4 @@
-# pulsar-openresty-proxy
+# Pulsar-openresty-proxy Introduction
 
 ## What's pulsar-openresty-proxy
 Pulsar-openresty-proxy is a simple dynamic proxy and gateway server for accessing apache pulsar broker depended [OpenResty](http://openresty.org/cn/).
