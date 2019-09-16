@@ -10,7 +10,7 @@ yum install pcre-devel openssl-devel gcc
 
 **注意事项： 如果不能访问外网的话， 请配置内部Yum Repo。 如/etc/yum.repos.d/修改Centos-Base.repo文件**
 
-#### 1. download openresty tar 建议openresty-1.11.2.3.tar.gz 
+#### 1. download openresty tar 建议1.11.2.3版本及以上版本
 
 `wget https://openresty.org/download/openresty-1.11.2.3.tar.gz`
 
