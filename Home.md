@@ -7,7 +7,7 @@ Pulsar-openresty-proxy is a simple dynamic proxy and gateway server for accessin
 
 - mave into code directory 
 
-- configuration：default configuration file path is "/etc/orProxy/orProxy.json".配置文件示例见 [pulsar-openresty-proxy配置文件说明](https://github.com/yumchina/pulsar-openresty-proxy/wiki/Configuration-File-sample)
+- configuration：default configuration file path is "/etc/orProxy/orProxy.json". See configuration file sample [pulsar-openresty-proxy config sample](https://github.com/yumchina/pulsar-openresty-proxy/wiki/Configuration-File-sample)
 
 - create nginx/openresty log directory
 
