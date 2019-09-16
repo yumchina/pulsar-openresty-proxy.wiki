@@ -19,4 +19,4 @@ Pulsar-openresty-proxy is a simple dynamic proxy and gateway server for accessin
 
 - Using 'curl http://127.0.0.1/health/ping' for orProxy healthy checking 
 
-Of cause，As mentioned before，pulsar-openresty-proxy is depended on Openresty. So we must instal Openresty service first.Please see [Openresty installing sample](https://github.com/yumchina/pulsar-openresty-proxy/wiki/How-to-install-openresty-for-pulsar-openresty-proxy)。
+Of cause，As mentioned before，pulsar-openresty-proxy is depended on Openresty. So we must install Openresty service first.Please see [Openresty installing sample](https://github.com/yumchina/pulsar-openresty-proxy/wiki/How-to-install-openresty-for-pulsar-openresty-proxy)。
