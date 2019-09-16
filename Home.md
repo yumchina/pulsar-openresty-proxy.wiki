@@ -15,8 +15,8 @@ Pulsar-openresty-proxy is a simple dynamic proxy and gateway server for accessin
 
 - sudo make install
  
-- 启动Pulsar OpenResty Proxy Server，使用orProxy start。[Pulsar Openresty Proxy Server命令说明](https://github.com/yumchina/pulsar-openresty-proxy/wiki/Pulsar-Openresty-Proxy-Command-Instruction)
+- Starting Pulsar OpenResty Proxy Server，Using orProxy start。[Pulsar Openresty Proxy Server CLI Tools](https://github.com/yumchina/pulsar-openresty-proxy/wiki/Pulsar-Openresty-Proxy-Command-Instruction)
 
 - curl http://127.0.0.1/health/ping
 
-当前，前面已经说明，pulsar-openresty-proxy 依赖于Openresty。所以在享受pulsar-openresty-proxy之前请先安装Openresty，后面我提供一个很好的安装例子，请参见[Openresty简易安装示例](https://github.com/yumchina/pulsar-openresty-proxy/wiki/How-to-install-openresty-for-pulsar-openresty-proxy)。
+Of cause，As mentioned before，pulsar-openresty-proxy is depended on Openresty. So we must instal Openresty service first.Please see[Openresty installing sample](https://github.com/yumchina/pulsar-openresty-proxy/wiki/How-to-install-openresty-for-pulsar-openresty-proxy)。
