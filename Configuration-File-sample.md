@@ -1,6 +1,8 @@
+#### 配置示例
+
 ```
 {
-  "profile": "local", //环境profile
+  "profile": "local", 
   "service_name":"GatewayService",
   "cluster_node_count" : 1, 
   "load_conf_delay" : 0,
@@ -10,8 +12,8 @@
     "zk_dynamic_upstream"
   ],
   "zookeeper_conf": {
-    "servers":["172.25.73.101:2181","172.25.73.102:2181","172.25.73.103:2181"], //zookeeper server地址列表
-    "timeout":5000 //zookeeper连接超时时间
+    "servers":["172.25.73.101:2181","172.25.73.102:2181","172.25.73.103:2181"], 
+    "timeout":5000
   },
   "application_conf":{
     "service_type":"gateway_service", //服务类型，目前仅支持gateway_service
@@ -20,7 +22,7 @@
     "access_log": "/var/log/orProxy/default.access.log", //全局access日志路径
     "error_log":"/var/log/orProxy/default.error.log", //全局错误日志路径
     "worker_processes_count":"auto",
-    "event_mode": "kqueue", //Nginx Event model(macox:kqueue, centos:epoll)
+    "event_mode": "kqueue", 
     "worker_rlimit":"65535",
     "worker_connections":"65535",
     "lua_code_cache":"on",
@@ -51,3 +53,17 @@
   }
 }
 ```
+#### 主要配置项说明
+zookeeper_conf.servers: zookeeper server地址列表
+zookeeper_conf.timeout: zookeeper连接超时时间
+
+application_conf.hosts: virtual host列表
+application_conf.access_log: 全局访问日志路径
+application_conf.error_log:全局错误日志路径
+
+application_conf.event_mode: Nginx Event model(macox:kqueue, linux:epoll)
+
+application_conf.hosts_conf.host: 指定virtual host name
+application_conf.hosts_conf.access_log: 指定virtual host访问日志路径
+application_conf.hosts_conf.error_log: 指定virtual host错误日志路径
+
