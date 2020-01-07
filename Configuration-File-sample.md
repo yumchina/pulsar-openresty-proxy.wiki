@@ -55,15 +55,20 @@
 ```
 #### 主要配置项说明
 zookeeper_conf.servers: zookeeper server地址列表
+
 zookeeper_conf.timeout: zookeeper连接超时时间
 
 application_conf.hosts: virtual host列表
+
 application_conf.access_log: 全局访问日志路径
+
 application_conf.error_log:全局错误日志路径
 
 application_conf.event_mode: Nginx Event model(macox:kqueue, linux:epoll)
 
 application_conf.hosts_conf.host: 指定virtual host name
+
 application_conf.hosts_conf.access_log: 指定virtual host访问日志路径
+
 application_conf.hosts_conf.error_log: 指定virtual host错误日志路径
 
