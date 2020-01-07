@@ -16,11 +16,11 @@
     "timeout":5000
   },
   "application_conf":{
-    "service_type":"gateway_service", //服务类型，目前仅支持gateway_service
-    "hosts":["localhost"], //vhost域名列表
+    "service_type":"gateway_service", 
+    "hosts":["localhost"],
     "log_level": "error",
-    "access_log": "/var/log/orProxy/default.access.log", //全局access日志路径
-    "error_log":"/var/log/orProxy/default.error.log", //全局错误日志路径
+    "access_log": "/var/log/orProxy/default.access.log", 
+    "error_log":"/var/log/orProxy/default.error.log",
     "worker_processes_count":"auto",
     "event_mode": "kqueue", 
     "worker_rlimit":"65535",
@@ -35,8 +35,8 @@
       {
         "host": "localhost",
         "log_level":"error",
-        "access_log":"/var/log/orProxy/localhost.access.log", //指定vhost的access日志路径
-        "error_log":"/var/log/orProxy/localhost.error.log", //指定vhost的error日志路径
+        "access_log":"/var/log/orProxy/localhost.access.log",
+        "error_log":"/var/log/orProxy/localhost.error.log", 
         "non_body":"true",
         "listen_port":80,
         "error_page_switch":"off",
